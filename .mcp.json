@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "gennesi": {
+      "type": "http",
+      "url": "https://api.gennesi.com.br/mcp"
+    }
+  }
+}

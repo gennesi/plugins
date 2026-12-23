@@ -1,0 +1,12 @@
+{
+  "name": "gennesi",
+  "displayName": "Gennesi",
+  "version": "0.1.0",
+  "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi, a partir do Claude Code.",
+  "author": { "name": "Gennesi", "url": "https://gennesi.com.br" },
+  "homepage": "https://gennesi.com.br",
+  "privacyPolicyUrl": "https://gennesi.com.br/politica-de-privacidade",
+  "repository": "https://github.com/gennesi/plugins",
+  "license": "MIT",
+  "keywords": ["gennesi", "cursos", "lms", "mcp"]
+}

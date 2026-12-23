@@ -1,0 +1,30 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "gennesi",
+  "displayName": "Gennesi",
+  "version": "0.1.0",
+  "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi, a partir do seu aplicativo de IA.",
+  "author": { "name": "Gennesi", "url": "https://gennesi.com.br" },
+  "homepage": "https://gennesi.com.br",
+  "repository": "https://github.com/gennesi/plugins",
+  "license": "MIT",
+  "keywords": ["gennesi", "cursos", "lms", "mcp"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Gennesi",
+        "shortDescription": "Cursos, alunos e relatórios da sua organização",
+        "longDescription": "Conecta o Codex à sua organização na Gennesi pelo navegador. Cursos novos nascem como rascunho, e você escolhe as permissões ao conectar.",
+        "developerName": "Gennesi",
+        "category": "Productivity",
+        "capabilities": ["Read", "Write"],
+        "websiteURL": "https://gennesi.com.br",
+        "privacyPolicyURL": "https://gennesi.com.br/politica-de-privacidade",
+        "defaultPrompt": [
+          "Crie um curso na Gennesi a partir deste documento.",
+          "Revise as aulas do meu curso na Gennesi."
+        ]
+      }
+    }
+  }
+}

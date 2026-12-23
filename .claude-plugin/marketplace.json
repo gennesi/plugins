@@ -1,0 +1,12 @@
+{
+  "name": "gennesi",
+  "owner": { "name": "Gennesi", "url": "https://gennesi.com.br" },
+  "description": "Plugin oficial da Gennesi.",
+  "plugins": [
+    {
+      "name": "gennesi",
+      "source": "./",
+      "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi."
+    }
+  ]
+}

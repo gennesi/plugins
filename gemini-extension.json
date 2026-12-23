@@ -1,0 +1,15 @@
+{
+  "name": "gennesi",
+  "version": "0.1.0",
+  "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi, a partir do Gemini CLI.",
+  "mcpServers": {
+    "gennesi": {
+      "type": "http",
+      "url": "https://api.gennesi.com.br/mcp",
+      "oauth": {
+        "enabled": true,
+        "clientId": "gennesi-gemini-cli"
+      }
+    }
+  }
+}
