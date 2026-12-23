@@ -34,4 +34,4 @@ Para pôr imagem numa aula, a pessoa precisa liberar `media:upload`. Siga `genne
 
 ## No fim
 
-Diga o que foi criado e o que ficou pendente. Lembre que é um rascunho: a pessoa revisa e publica no painel da Gennesi.
+Diga o que foi criado e o que ficou pendente. Lembre que é um rascunho e que os alunos ainda não veem. A pessoa pode publicar no painel da Gennesi ou pedir a você, e aí vale a skill `publicar-curso`. Não publique por conta própria.

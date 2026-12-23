@@ -2,7 +2,7 @@
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "gennesi",
   "displayName": "Gennesi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi, a partir do seu aplicativo de IA.",
   "author": { "name": "Gennesi", "url": "https://gennesi.com.br" },
   "homepage": "https://gennesi.com.br",

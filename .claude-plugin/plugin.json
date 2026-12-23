@@ -1,7 +1,7 @@
 {
   "name": "gennesi",
   "displayName": "Gennesi",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Crie e revise cursos, matricule alunos e acompanhe o progresso na Gennesi, a partir do Claude Code.",
   "author": { "name": "Gennesi", "url": "https://gennesi.com.br" },
   "homepage": "https://gennesi.com.br",

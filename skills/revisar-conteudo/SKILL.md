@@ -24,6 +24,6 @@ Entregue uma lista por aula com o trecho atual, o problema e a correção sugeri
 - Aula publicada continua publicada: a mudança pode aparecer para os alunos na hora. Avise antes de gravar.
 - Use `gennesi_lesson_update` só com os campos que mudam. `content` substitui o documento inteiro, então parta do que você leu e preserve imagens, vídeos e anexos.
 - Mande em `expectedUpdatedAt` o `updatedAt` que você leu. Se houver conflito, alguém editou no meio: leia de novo e mostre a diferença.
-- Não arquive nem reordene nada que não tenha sido pedido.
+- Não publique, arquive nem reordene nada que não tenha sido pedido. Arquivar uma aula que os alunos veem também precisa de `content:publish`.
 
 No fim, diga quais aulas mudaram e quais ficaram de fora.

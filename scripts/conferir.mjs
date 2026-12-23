@@ -10,6 +10,7 @@ const MCP_URL = 'https://api.gennesi.com.br/mcp'
 const TOOLS = new Set(`
 get_capabilities get_organization_context search
 course_archive course_create_draft course_get course_list course_update_draft course_upsert_outline
+course_publish course_publish_check course_unpublish
 module_create module_list module_reorder module_update
 lesson_create lesson_get_batch lesson_list lesson_reorder lesson_update
 media_abort_upload media_complete_upload media_get media_get_processing_status media_list media_prepare_upload media_publish_image
